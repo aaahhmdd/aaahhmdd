@@ -45,4 +45,16 @@ Node.js · Python · PostgreSQL
 
 ## 📌 Featured Projects
 
+kubernetes-demo
+
+Containerized application deployed to Kubernetes with Docker and Kubernetes resources.
+
+devops-pipelines
+
+CI/CD pipeline implementation demonstrating automated build, test, and deployment workflows.
+
+autonomous-delivery-cart
+
+Cloud-backed autonomous delivery system integrating AWS services, IoT, mobile applications, and real-world delivery workflows.
+
 ...
