@@ -1,43 +1,48 @@
-# 👋 Hi, I'm Ahmed Sameh
+# Hi, I'm Ahmed Sameh 
 
-🎓 Software and Computer Engineering student at Ain Shams University  
-🔍 Interested in Test Automation, Data Engineering, and Full-Stack Development  
-📈 Always exploring new tools, cloud technologies, and best practices
+### Cloud & DevOps Engineer
+
+I build and automate cloud infrastructure, deployment pipelines,
+and scalable backend systems using AWS and modern DevOps practices.
+
+☁️ AWS
+⚙️ Infrastructure as Code
+🐳 Docker
+☸️ Kubernetes
+🔄 CI/CD
+💻 Node.js / Python
+🗄️ PostgreSQL / DynamoDB
 
 ---
 
-## 📂 Portfolio Projects
+## 🚀 What I Work On
 
-### 🛒 [nopCommerce Automation Testing (BDD with Selenium)](https://github.com/aaahhmdd/demonopcommerce_Automation_testing)
-- Built a Cucumber BDD framework with 40+ scenarios covering core e-commerce workflows
-- Used Page Object Model (POM), soft assertions, dynamic dropdowns, and multi-tab testing
-- Configured Maven and Cucumber reporting for automated test documentation
-
-### 🧑‍🏫 [Distributed Online Marketplace System](https://github.com/aaahhmdd/Online_Market_System)
-- Simulated a distributed online store with modular Java backend and RESTful services
-- Designed partitioned SQL database and implemented secure transactions and inventory tracking
-
-### 🐾 Shelter Management Database System
-- Built a full pipeline from ERD to star schema and visualized key metrics using Power BI
-- Used SQL Server, SSIS, and Mockaroo to simulate and test shelter operations
-
-### 🥗 [Gamified Nutrition App (UI/UX + SE)](https://github.com/aaahhmdd/Gamification-of-Nutrition)
-- Designed an app promoting healthy eating with gamification and AI-based meal planning
-- Created system models and UI prototypes using Figma and UML
-
-### 🎬 [Movie Recommendation System (Java)]()
-- Console app using file parsing and Java OOP to recommend movies based on genre preferences
-- Validated data inputs and performed unit testing using JUnit
+- Cloud infrastructure and architecture
+- Infrastructure as Code with AWS CDK
+- Containerization with Docker
+- Kubernetes deployments
+- CI/CD automation
+- Serverless and backend systems
+- Cloud-native application development
 
 ---
 
 ## 🛠️ Tech Stack
-`Java` `Selenium` `Cucumber` `TestNG` `Maven` `SQL` `Python`  
-`Git` `GitHub` `JUnit` `Power BI` `SSIS` `Figma` `UML`
+
+Cloud
+AWS · EC2 · S3 · Lambda · API Gateway · Cognito · RDS · DynamoDB
+
+DevOps
+Docker · Kubernetes · GitHub Actions · Linux · CI/CD
+
+Infrastructure
+AWS CDK · Infrastructure as Code
+
+Backend
+Node.js · Python · PostgreSQL
 
 ---
 
-## 📫 Let's Connect!
-- 📧 Email: ahmeddssameh0@gmail.com  
-- 💼 LinkedIn: [www.linkedin.com/in/ahmeddssameh0]()
+## 📌 Featured Projects
 
+...
