@@ -1,4 +1,4 @@
-# Hi, I'm Ahmed Sameh 👋
+# Hi, I'm Ahmed Sameh 
 
 ### Cloud & DevOps Engineer
 
@@ -14,7 +14,7 @@ I build and automate cloud infrastructure, deployment pipelines, and scalable ba
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a Cloud & DevOps Engineer focused on designing, deploying, and automating cloud-based systems.
 
@@ -34,7 +34,7 @@ I enjoy turning application requirements into reliable, automated, and scalable 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Cloud
 
@@ -58,9 +58,9 @@ I enjoy turning application requirements into reliable, automated, and scalable 
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-### ☸️ Kubernetes Demo
+### Kubernetes Demo
 
 A containerized application demonstrating Docker and Kubernetes deployment concepts.
 
@@ -68,7 +68,7 @@ A containerized application demonstrating Docker and Kubernetes deployment conce
 
 ---
 
-### 🔄 DevOps Pipelines
+### DevOps Pipelines
 
 A CI/CD project demonstrating automated software delivery workflows using GitHub Actions.
 
@@ -76,7 +76,7 @@ A CI/CD project demonstrating automated software delivery workflows using GitHub
 
 ---
 
-### ☁️ Acquisitions
+### Acquisitions
 
 A backend application exploring cloud-ready application architecture and database integration.
 
@@ -84,7 +84,7 @@ A backend application exploring cloud-ready application architecture and databas
 
 ---
 
-### 🤖 Autonomous Delivery Cart
+### Autonomous Delivery Cart
 
 A cloud-backed autonomous delivery system designed for compounds, hotels, and gated communities.
 
@@ -94,15 +94,17 @@ The project combines cloud infrastructure, backend services, mobile applications
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 * **AWS Certified Solutions Architect – Associate**
 * **Microsoft Azure Fundamentals**
 * **Huawei Student Ambassador – Cloud**
+* **NTI Linux Adminstration**
+* **Kaitech – Python**
 
 ---
 
-## 🎯 Currently Focused On
+## Currently Focused On
 
 * Advanced AWS architecture
 * Kubernetes & container orchestration
@@ -113,11 +115,11 @@ The project combines cloud infrastructure, backend services, mobile applications
 
 ---
 
-## 📫 Connect With Me
+## Connect With Me
 
-* 💼 LinkedIn: [Ahmed Sameh](www.linkedin.com/in/ahmeddssameh0)
-* 📧 Email: [Contact Me](ahmeddssameh0@gmail.com)
-* 💻 GitHub: [@aaahhmdd](https://github.com/aaahhmdd)
+* LinkedIn: [Ahmed Sameh](www.linkedin.com/in/ahmeddssameh0)
+* Email: [Contact Me](ahmeddssameh0@gmail.com)
+* GitHub: [@aaahhmdd](https://github.com/aaahhmdd)
 
 ---
 
