@@ -15,7 +15,7 @@ and scalable backend systems using AWS and modern DevOps practices.
 
 ---
 
-## 🚀 What I Work On
+## What I Work On
 
 - Cloud infrastructure and architecture
 - Infrastructure as Code with AWS CDK
@@ -27,7 +27,7 @@ and scalable backend systems using AWS and modern DevOps practices.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 Cloud
 AWS · EC2 · S3 · Lambda · API Gateway · Cognito · RDS · DynamoDB
@@ -43,18 +43,15 @@ Node.js · Python · PostgreSQL
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
-kubernetes-demo
-
+- Kubernetes-demo
 Containerized application deployed to Kubernetes with Docker and Kubernetes resources.
 
-devops-pipelines
-
+- Devops-pipelines
 CI/CD pipeline implementation demonstrating automated build, test, and deployment workflows.
 
-autonomous-delivery-cart
-
+- Autonomous-delivery-cart
 Cloud-backed autonomous delivery system integrating AWS services, IoT, mobile applications, and real-world delivery workflows.
 
 ...
