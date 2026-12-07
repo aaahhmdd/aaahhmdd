@@ -60,30 +60,6 @@ I enjoy turning application requirements into reliable, automated, and scalable 
 
 ## Featured Projects
 
-### Kubernetes Demo
-
-A containerized application demonstrating Docker and Kubernetes deployment concepts.
-
-**Tech:** Docker · Kubernetes · Node.js
-
----
-
-### DevOps Pipelines
-
-A CI/CD project demonstrating automated software delivery workflows using GitHub Actions.
-
-**Tech:** GitHub Actions · CI/CD · Docker
-
----
-
-### Acquisitions
-
-A backend application exploring cloud-ready application architecture and database integration.
-
-**Tech:** Node.js · PostgreSQL · Drizzle ORM
-
----
-
 ### Autonomous Delivery Cart
 
 A cloud-backed autonomous delivery system designed for compounds, hotels, and gated communities.
