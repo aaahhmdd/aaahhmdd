@@ -1,101 +1,72 @@
-# Hi, I'm Ahmed Sameh 
+# Hi, I'm Ahmed Sameh 👋
 
 ### Cloud & DevOps Engineer
 
 I build and automate cloud infrastructure, deployment pipelines, and scalable backend systems using AWS and modern DevOps practices.
 
+AWS Certified Solutions Architect (Associate) and a Computer & Systems Engineering graduate from Ain Shams University. I work mostly on AWS: building backends with CDK and CloudFormation, running apps on Linux, and setting up deployments with Docker and GitHub Actions.
+
+📍 Based in Cairo, currently looking for a junior cloud or DevOps role.
+
 <p>
   <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=flat-square&logo=amazonaws" />
   <img src="https://img.shields.io/badge/Docker-Containerization-blue?style=flat-square&logo=docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=flat-square&logo=kubernetes" />
   <img src="https://img.shields.io/badge/AWS%20CDK-Infrastructure%20as%20Code-FF9900?style=flat-square&logo=amazonaws" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions" />
 </p>
 
 ---
 
-## About Me
+## 🛠 Tech Stack
 
-I'm a Cloud & DevOps Engineer focused on designing, deploying, and automating cloud-based systems.
+**Cloud:** `AWS` · `EC2` · `S3` · `Lambda` · `API Gateway` · `Cognito` · `RDS` · `DynamoDB` · `CloudWatch` · `SNS` · `IAM`
 
-My main areas of interest include:
+**Infrastructure as Code:** `AWS CDK (TypeScript)` · `CloudFormation`
 
-* ☁️ AWS Cloud Architecture
-* 🏗️ Infrastructure as Code
-* 🔄 CI/CD Automation
-* 🐳 Docker & Containerization
-* ☸️ Kubernetes
-* 🐧 Linux & Cloud Infrastructure
-* ⚙️ Backend & Serverless Systems
-* 🗄️ Cloud Databases
-* 🔐 Cloud Security & Identity Management
+**DevOps:** `Docker` · `GitHub Actions` · `Linux` · `Bash`
 
-I enjoy turning application requirements into reliable, automated, and scalable infrastructure.
+**Backend:** `Node.js` · `Python` · `SQL / PostgreSQL` · `REST APIs`
+
+**Tools:** `Git` · `GitHub` · `Postman` · `Nginx`
+
+**Familiar with:** `Kubernetes` · `Terraform` · `Azure` · `Oracle Cloud` · `Huawei Cloud`
 
 ---
 
-## Tech Stack
+## 🚀 Featured Projects
 
-### Cloud
+**[autonomous-delivery-cart](https://github.com/aaahhmdd/autonomous-delivery-cart)**: my graduation project, a cloud-backed autonomous delivery system for compounds, hotels, and gated communities. It's a serverless AWS backend (CDK, Lambda, API Gateway, RDS, DynamoDB, Cognito) for the delivery system.
 
-`AWS` · `EC2` · `S3` · `Lambda` · `API Gateway` · `Cognito` · `RDS` · `DynamoDB`
-
-### DevOps
-
-`Docker` · `Kubernetes` · `GitHub Actions` · `CI/CD` · `Linux`
-
-### Infrastructure
-
-`AWS CDK` · `Infrastructure as Code`
-
-### Backend
-
-`Node.js` · `Python` · `PostgreSQL` · `REST APIs`
-
-### Tools
-
-`Git` · `GitHub` · `Postman` · `Nginx`
+**[serverless-image-processing](https://github.com/aaahhmdd/serverless-image-processing)**: an S3/Lambda pipeline that resizes and watermarks images, deployed with CloudFormation.
 
 ---
 
-## Featured Projects
+## 🎓 Certifications
 
-### Autonomous Delivery Cart
-
-A cloud-backed autonomous delivery system designed for compounds, hotels, and gated communities.
-
-The project combines cloud infrastructure, backend services, mobile applications, IoT, and autonomous navigation.
-
-**Tech:** AWS · CDK · Lambda · API Gateway · Cognito · PostgreSQL · DynamoDB · IoT
+- **AWS Certified Solutions Architect – Associate**
+- **Microsoft Azure Fundamentals (AZ-900)**
+- **Oracle Cloud Infrastructure**
+- **Huawei HCCDA – Tech Essentials**
+- **Red Hat Linux Administration** (NTI)
 
 ---
 
-## Certifications
+## 🔭 Currently Focused On
 
-* **AWS Certified Solutions Architect – Associate**
-* **Microsoft Azure Fundamentals**
-* **Huawei Student Ambassador – Cloud**
-* **NTI Linux Adminstration**
-* **Kaitech – Python**
-
----
-
-## Currently Focused On
-
-* Advanced AWS architecture
-* Kubernetes & container orchestration
-* CI/CD and deployment automation
-* Infrastructure as Code
-* Cloud-native backend systems
-* Building production-ready cloud infrastructure
+- Advanced AWS architecture
+- CI/CD and deployment automation
+- Infrastructure as Code
+- Cloud-native backend systems
+- Building production-ready cloud infrastructure
 
 ---
 
-## Connect With Me
+## 📫 Connect With Me
 
-* LinkedIn: [Ahmed Sameh](www.linkedin.com/in/ahmeddssameh0)
-* Email: [Contact Me](ahmeddssameh0@gmail.com)
-* GitHub: [@aaahhmdd](https://github.com/aaahhmdd)
+- LinkedIn: [ahmeddssameh0](https://www.linkedin.com/in/ahmeddssameh0)
+- Credly: [ahmeddssameh0](https://credly.com/users/ahmeddssameh0)
+- Email: [ahmeddssameh0@gmail.com](mailto:ahmeddssameh0@gmail.com)
+- GitHub: [@aaahhmdd](https://github.com/aaahhmdd)
 
 ---
 
